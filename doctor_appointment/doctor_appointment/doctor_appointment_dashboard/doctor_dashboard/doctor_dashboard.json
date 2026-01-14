@@ -1,0 +1,29 @@
+{
+ "cards": [],
+ "charts": [
+  {
+   "chart": "Appointments per Doctor",
+   "width": "Half"
+  },
+  {
+   "chart": "Doctors By Status",
+   "width": "Half"
+  },
+  {
+   "chart": "Doctor by Department",
+   "width": "Half"
+  }
+ ],
+ "creation": "2026-01-02 10:07:35.346503",
+ "dashboard_name": "Doctor Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2026-01-07 18:00:23.763160",
+ "modified_by": "Administrator",
+ "module": "Doctor Appointment",
+ "name": "Doctor Dashboard",
+ "owner": "Administrator"
+}

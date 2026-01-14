@@ -1,7 +1,34 @@
-.DS_Store
+# =========================
+# Python
+# =========================
+__pycache__/
 *.pyc
 *.egg-info
 *.swp
-tags
-doctor_appointment/docs/current
+
+# =========================
+# Frappe / Node
+# =========================
+.env
+*.log
 node_modules/
+dist/
+doctor_appointment/docs/current
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Misc
+# =========================
+tags
+

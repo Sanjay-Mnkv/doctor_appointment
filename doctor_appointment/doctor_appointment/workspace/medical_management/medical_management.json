@@ -1,0 +1,105 @@
+{
+ "charts": [
+  {
+   "chart_name": "Patients Over Time",
+   "label": "Patients Over Time"
+  },
+  {
+   "chart_name": "Doctors By Status",
+   "label": "Doctors By Status"
+  },
+  {
+   "chart_name": "Total Patients",
+   "label": "Total Patients"
+  },
+  {
+   "chart_name": "Appointments per Doctor",
+   "label": "Appointments per Doctor"
+  },
+  {
+   "chart_name": "Emergency Patients",
+   "label": "Emergency Patients"
+  },
+  {
+   "chart_name": "Active Patients",
+   "label": "Active Patients"
+  }
+ ],
+ "content": "[{\"id\":\"UTNkzauoZL\",\"type\":\"header\",\"data\":{\"text\":\"<span class=\\\"h4\\\">Medical Management</span>\",\"col\":12}},{\"id\":\"9ImAEgrzHw\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Medical History\",\"col\":3}},{\"id\":\"8ZuZPdbb-A\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Patient Summary\",\"col\":3}},{\"id\":\"H9ZyvShILe\",\"type\":\"shortcut\",\"data\":{\"shortcut_name\":\"Doctor Appointment Summary\",\"col\":3}},{\"id\":\"2yx9FXMDad\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Doctors By Status\",\"col\":12}},{\"id\":\"oT2p_pWkyA\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Appointments per Doctor\",\"col\":12}},{\"id\":\"fIRPEezVIr\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Patients Over Time\",\"col\":12}},{\"id\":\"X5I95QDsNa\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Total Patients\",\"col\":12}},{\"id\":\"xUy4sq5g7q\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Emergency Patients\",\"col\":12}},{\"id\":\"TtDT7hrZvL\",\"type\":\"chart\",\"data\":{\"chart_name\":\"Active Patients\",\"col\":12}},{\"id\":\"MzRFvY-T3w\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Doctor Visit\",\"col\":4}},{\"id\":\"6wqBWG0nDf\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Patient\",\"col\":4}},{\"id\":\"BuCh8O-x7M\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Appointment\",\"col\":4}},{\"id\":\"vG5IsvMeS3\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Doctor\",\"col\":4}},{\"id\":\"4TqJqxR96J\",\"type\":\"quick_list\",\"data\":{\"quick_list_name\":\"Department\",\"col\":4}}]",
+ "creation": "2026-01-07 23:10:31.996602",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "heart-active",
+ "idx": 0,
+ "is_hidden": 0,
+ "label": "Medical Management",
+ "links": [],
+ "modified": "2026-01-08 10:21:11.055944",
+ "modified_by": "Administrator",
+ "module": "Doctor Appointment",
+ "name": "Medical Management",
+ "number_cards": [],
+ "owner": "Administrator",
+ "parent_page": "Users",
+ "public": 1,
+ "quick_lists": [
+  {
+   "document_type": "Doctor Visit",
+   "label": "Doctor Visit",
+   "quick_list_filter": "[]"
+  },
+  {
+   "document_type": "Patient",
+   "label": "Patient",
+   "quick_list_filter": "[]"
+  },
+  {
+   "document_type": "Appointment",
+   "label": "Appointment",
+   "quick_list_filter": "[]"
+  },
+  {
+   "document_type": "Doctor",
+   "label": "Doctor",
+   "quick_list_filter": "[]"
+  },
+  {
+   "document_type": "Department",
+   "label": "Department",
+   "quick_list_filter": "[]"
+  }
+ ],
+ "roles": [
+  {
+   "role": "System Manager"
+  }
+ ],
+ "sequence_id": 23.0,
+ "shortcuts": [
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Medical History",
+   "link_to": "Medical History",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Doctor Appointment Summary",
+   "link_to": "Doctor Appointment Summary",
+   "type": "Report"
+  },
+  {
+   "color": "Grey",
+   "doc_view": "List",
+   "label": "Patient Summary",
+   "link_to": "Patient Summary",
+   "type": "Report"
+  }
+ ],
+ "title": "Medical Management"
+}

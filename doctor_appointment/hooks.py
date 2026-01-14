@@ -4,6 +4,11 @@ app_publisher = "Sanjay"
 app_description = "Doctor Booking"
 app_email = "doctor@gmail.com"
 app_license = "jjj"
+ddoctype_calendar_js = {
+    "Appointment": "public/js/appointment_calendar.js"
+}
+
+
 
 # Includes in <head>
 # ------------------
